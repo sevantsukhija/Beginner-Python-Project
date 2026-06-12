@@ -1,0 +1,34 @@
+import random
+
+user_input = int(input("Which number do you chose?" 
+" Type 0 for rock , 1 for paper and 2 for scissors"))
+
+if 0 <= user_input <= 2:
+ print("Your input = " + str(user_input))
+
+
+computer_input = random.randint(0,2)
+
+if 0 <= user_input <= 2:
+  print("Computer input = " + str(computer_input))
+  
+
+
+if 0 <= user_input <= 2 :
+    if user_input == 0 and computer_input == 2:
+     print("YOU WIN")
+    elif user_input == 2 and computer_input == 0:
+        print("YOU LOST")
+    elif user_input > computer_input:
+     print("YOU WIN")
+    elif user_input < computer_input:
+     print("YOU LOST")
+    elif user_input == computer_input:
+     print("ITS A DRAW")
+else:
+    print("Wrong input")
+
+
+    
+
+   
