@@ -1,0 +1,42 @@
+import random
+
+words = ["python", "apple", "school", "computer", "gaming"]
+word = random.choice(words)
+
+guessed = ""
+lives = 3
+
+print("🎮 Welcome to Hangman!")
+print("You have 3 lives.")
+
+while lives > 0:
+    display = ""
+
+    for letter in word:
+        if letter in guessed:
+            display += letter + " "
+        else:
+            display += "_ "
+
+    print("\nWord:", display)
+    print("Lives left:", lives)
+
+    if "_" not in display:
+        print(" Congratulations! You guessed the word:", word)
+        break
+
+    guess = input("Enter a letter: ").lower()
+
+    if guess in guessed:
+        print("You already guessed that letter!")
+        continue
+
+    guessed += guess
+
+    if guess not in word:
+        lives -= 1
+        print(" Wrong guess! You lost a life.")
+
+if lives == 0:
+    print("\n Game Over!")
+    print("The word was:", word)
