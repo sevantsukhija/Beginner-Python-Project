@@ -1,0 +1,12 @@
+print("WELCOME TO TIP CALCULATOR") 
+print("             |              ")
+print("             |              ")
+print("             |              ")
+
+
+total_bill = int(input("what was the total bill?"))
+tip_percentage = int(input("percentage of tip given?"))
+total_people = int(input("number of people?"))
+
+each_cost = (total_bill + tip_percentage*total_bill/100 )/total_people
+print(each_cost)
