@@ -1,0 +1,52 @@
+print("WELCOME TO PYTHON PIZZA DELIVERY PORTAL")
+
+cost_size_S = 25
+cost_size_M = 50
+cost_size_L = 75
+
+cost_olive = 35
+
+cost_cheeseburst = 55
+
+pizza_size = input("which size of pizza do you want  S , M OR L?")
+pizza_olive = int(input("do you want olive on it?"))
+pizza_cheeseburst = int(input("do you want cheesebusrt base?"))
+
+bill = 0
+
+# PIZZA SIZE
+if pizza_size == "S":
+    bill += cost_size_S
+elif pizza_size == "M":
+    bill += cost_size_M
+elif pizza_size == "L":
+    bill += cost_size_L
+
+else:
+    print("wrong input")
+
+
+# PIZZA OLIVE
+if pizza_olive == 1:
+    bill += cost_olive
+elif pizza_olive == 2:
+    bill += 0
+
+else:
+    print("wrong input")
+
+
+
+# PIZZA CHEESEBURST
+if pizza_cheeseburst == 1:
+    bill += cost_cheeseburst
+elif pizza_cheeseburst == 2:
+    bill += 0
+
+else:
+    print("wrong input")
+
+
+print("BILL = " + str(bill))
+
+print("THANKYOU")
